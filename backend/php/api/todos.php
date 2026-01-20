@@ -1,12 +1,12 @@
 <?php
-$servername = "db";
-$username = "root";
-$password = "rootpassword";
-$dbname = "todo_app";
 
-// Create connection
-$conn = mysqli_connect($servername, $username, $password, $dbname);
+header('Content-Type: appliction.json');
 
-$result = $conn->query("Select * from todos");
+$todos = [
+    "Koeien melken",
+    "rs6 nieuwe wielen",
+    "kaas halen in aldi"
+];
 
+echo json_encode($todos);
 ?>

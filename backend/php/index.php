@@ -6,12 +6,7 @@
     <title>Document</title>
 </head>
 <body>
-    <p>test</p>
-    <section>
-        <div class="1">1</div>
-        <div class="2">2</div>
-        <div class="3">3</div>
-        <div></div>
-    </section>
+    <H2>hello world</H2>
+    
 </body>
-</html>         
+</html>
